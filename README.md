@@ -1,6 +1,9 @@
 <div align="center">
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/adarsh-id-cards/.github/main/profile/assets/adarsh-header.png" width="100%" alt="Adarsh ID Cards">
+<img src="./download%20%284%29.png" width="100%" alt="Adarsh ID Cards">
+
+</div>
 
 <br>
 
